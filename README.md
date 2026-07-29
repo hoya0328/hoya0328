@@ -1,15 +1,15 @@
 <div align="center">
 
-![HOYA Profile Header](https://capsule-render.vercel.app/api?type=waving&color=0:111827,55:2563eb,100:22d3ee&height=220&section=header&text=HOYA&fontSize=64&fontColor=ffffff&fontAlignY=35&desc=AI%20Product%20Engineer&descAlignY=56&descSize=22)
+![HOYA Profile Header](https://capsule-render.vercel.app/api?type=egg&color=0:052e16,45:047857,75:10b981,100:a3e635&height=240&section=header&text=HOYA&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=AI%20Product%20Engineer&descAlignY=59&descSize=22&animation=fadeIn)
 
 ### Turning Ideas into Products People Can Actually Use.
 
 사용자의 문제를 발견하고, 제품의 방향을 설계하고,  
 직접 사용할 수 있는 결과물까지 완성합니다.
 
-![Product Strategy](https://img.shields.io/badge/Product-Strategy-111827?style=flat-square)
-![User Experience](https://img.shields.io/badge/User-Experience-2563eb?style=flat-square)
-![Technical Execution](https://img.shields.io/badge/Technical-Execution-0891b2?style=flat-square)
+![Product Strategy](https://img.shields.io/badge/Product-Strategy-14532d?style=flat-square)
+![User Experience](https://img.shields.io/badge/User-Experience-047857?style=flat-square)
+![Technical Execution](https://img.shields.io/badge/Technical-Execution-10b981?style=flat-square)
 
 </div>
 
