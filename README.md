@@ -1,6 +1,6 @@
 <div align="center">
 
-![HOYA Profile Header](https://capsule-render.vercel.app/api?type=venom&color=0:16a34a,45:34d399,75:86efac,100:d9f99d&height=230&section=header&text=HOYA&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=AI%20Product%20Engineer&descAlignY=60&descSize=20&animation=fadeIn)
+![HOYA Profile Header](https://capsule-render.vercel.app/api?type=speech&color=0:16a34a,45:34d399,75:86efac,100:d9f99d&height=230&section=header&text=HOYA&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=AI%20Product%20Engineer&descAlignY=60&descSize=20&animation=fadeIn)
 
 ### Turning Ideas into Products People Can Actually Use.
 
