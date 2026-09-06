@@ -25,13 +25,13 @@
 
 ## Selected projects
 
-### 01. MoneyGun · 개인용 투자 자동화 시스템
+### 01. Signal Guild · 개인용 AI 투자 운영 시스템
 
-<a href="https://github.com/hoya0328/MoneyGun">
-  <img src="https://raw.githubusercontent.com/hoya0328/MoneyGun/main/docs/assets/portfolio-banner.png" width="100%" alt="MoneyGun — 작은 투자회사의 판단 과정을 한눈에" />
+<a href="https://github.com/hoya0328/signal-guild">
+  <img src="https://raw.githubusercontent.com/hoya0328/signal-guild/main/docs/assets/portfolio-banner.png" width="100%" alt="Signal Guild — 여러 시선이 모여 하나의 투자 결정을 만듭니다" />
 </a>
 
-자동매매가 무엇을 근거로 판단하고, 어떤 조건에서 주문을 멈추는지 직접 이해할 수 있는 서비스를 만들고 있습니다. 공시·차트·찬반 검토·위험 관리 역할을 픽셀 직원으로 표현해 복잡한 상태를 하나의 사무실에서 살펴볼 수 있도록 구성했습니다.
+자동매매가 무엇을 근거로 판단하고, 어떤 조건에서 주문을 멈추는지 직접 이해할 수 있는 서비스를 만들고 있습니다. 공시·차트·찬반 검토·위험 관리 역할을 픽셀 길드원으로 표현해 복잡한 상태를 하나의 오피스에서 살펴볼 수 있도록 구성했습니다.
 
 - **기획의 중심:** 매매 결과뿐 아니라 판단 근거, 차단 이유, 운영 상태를 확인할 수 있는 경험입니다.
 - **설계에서 다룬 문제:** 분석과 실제 주문 권한을 분리하고, 불확실한 주문은 재전송하기 전에 증권사 기록과 대조하도록 했습니다.
@@ -39,7 +39,7 @@
 
 `React` `TypeScript` `Python` `FastAPI` `SQLite` `Kiwoom REST API`
 
-[저장소와 설계 보기 →](https://github.com/hoya0328/MoneyGun) · [사용 가이드](https://github.com/hoya0328/MoneyGun/blob/main/docs/USER_GUIDE.md)
+[저장소와 설계 보기 →](https://github.com/hoya0328/signal-guild) · [사용 가이드](https://github.com/hoya0328/signal-guild/blob/main/docs/USER_GUIDE.md)
 
 ### 02. FLICK · 감정에서 시작하는 영화 기록
 
