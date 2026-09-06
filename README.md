@@ -1,110 +1,80 @@
 <div align="center">
 
-![HOYA Profile Header](https://capsule-render.vercel.app/api?type=speech&color=0:16a34a,45:34d399,75:86efac,100:d9f99d&height=230&section=header&text=HOYA&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=AI%20Product%20Engineer&descAlignY=60&descSize=20&animation=fadeIn)
+![HOYA Profile Header](https://capsule-render.vercel.app/api?type=speech&color=0:172554,38:0369a1,72:0d9488,100:a7f3d0&height=230&section=header&text=HOYA&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=AI%20Product%20Engineer&descAlignY=60&descSize=20&animation=fadeIn)
 
-### Turning Ideas into Products People Can Actually Use.
+### Turning ideas into products people can actually use.
 
-사용자의 문제를 발견하고, 제품의 방향을 설계하고,  
-직접 사용할 수 있는 결과물까지 완성합니다.
+사용자의 문제를 발견하고 제품의 방향을 설계해,<br />
+직접 만지고 검증할 수 있는 결과물까지 완성합니다.
 
-![Product Strategy](https://img.shields.io/badge/Product-Strategy-14532d?style=flat-square)
-![User Experience](https://img.shields.io/badge/User-Experience-047857?style=flat-square)
-![Technical Execution](https://img.shields.io/badge/Technical-Execution-10b981?style=flat-square)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Product_%C3%97_AI-0f766e?style=flat-square)](#selected-projects)
+[![Blog](https://img.shields.io/badge/Blog-Tistory-f97316?style=flat-square)](https://letshoya.tistory.com/)
+[![Email](https://img.shields.io/badge/Email-letshoya%40naver.com-2563eb?style=flat-square)](mailto:letshoya@naver.com)
 
 </div>
 
 ---
 
-## About Me
+## About me
 
-컴퓨터공학을 전공하며 **제품 기획과 기술 구현을 함께 이해하는 PM**으로 성장하고 있습니다.
+컴퓨터공학을 전공하며 **제품 기획과 기술 구현을 함께 이해하는 AI Product Engineer**로 성장하고 있습니다. 막연한 아이디어를 사용자 문제, 핵심 지표와 실행 가능한 MVP로 구조화하고 직접 동작하는 제품으로 연결하는 일을 좋아합니다.
 
-사용자의 문제를 구체적인 제품 경험으로 바꾸고, 핵심 기능을 빠르게 구조화해 실제로 작동하는 프로토타입까지 만드는 일을 좋아합니다. 서비스 기획, UX 흐름, 비즈니스 모델과 기술 구현을 하나의 제품 과정으로 연결하는 것이 강점입니다.
-
-AI 영상 스타트업에서 약 **40개월간 System Engineer**로 근무한 경험을 통해 제품이 기획과 개발에서 끝나지 않고 실제 환경에서 지속적으로 제공되는 과정까지 바라보게 되었습니다. 이 경험은 구현 가능성과 운영 현실을 함께 고려하는 제품 의사결정의 기반이 되었습니다.
-
-## How I Build Products
+AI 영상 스타트업에서 약 **40개월간 System Engineer**로 근무하며 제품이 기획과 개발에서 끝나지 않고 실제 환경에서 안정적으로 제공되는 과정까지 경험했습니다. 그래서 새로운 기능을 만들 때도 구현 가능성, 데이터 경계, 운영과 복구를 함께 설계합니다.
 
 ```text
-Discover the Problem
-        ↓
-Define the Core Experience
-        ↓
-Design the Product Flow
-        ↓
-Build the MVP
-        ↓
-Learn and Improve
+Discover → Define → Design → Build → Validate → Operate
 ```
 
-| Product Thinking | Technical Fluency | Execution |
-|---|---|---|
-| 사용자 문제 정의<br>핵심 가치와 우선순위 설정<br>서비스·비즈니스 모델 설계 | 개발 구조와 구현 가능성 이해<br>Frontend·Backend 협업 언어<br>AI 활용 프로토타이핑 | 아이디어를 빠르게 화면으로 구현<br>MVP 범위 설정과 배포<br>피드백 기반 개선 |
+## Selected projects
 
-## Experience
+### MoneyGun · AI Investment Company OS
 
-### AI 영상 스타트업 · System Engineer
-
-`약 40개월`
-
-실제 서비스 환경을 경험하며 제품의 완성도는 기능뿐 아니라 사용자가 안정적으로 서비스를 이용하는 전체 과정에서 만들어진다는 관점을 얻었습니다. 이 경험을 바탕으로 기술 조직과 원활하게 소통하고, 실행 가능성과 지속 가능성을 함께 고려하는 제품을 기획합니다.
-
-## Project Portfolio
-
-### 01. Product Management & Service Design
-
-해커톤과 동아리에서 PM으로 참여해 문제를 정의하고, 사용자 경험과 서비스 구조를 설계한 프로젝트입니다.
-
-| Project | User Problem | Product Design |
-|---|---|---|
-| **Plantmate** | 1인 가구가 자신의 환경과 취향에 맞는 식물을 선택하고 관리하기 어려운 문제 | 추천 테스트에서 커머스와 구독까지 이어지는 사용자 여정과 비즈니스 모델 설계 |
-| **TitchTitch** | 디지털 약자가 실제 키오스크 앞에서 느끼는 부담과 반복 학습의 어려움 | 가상 시뮬레이션과 개인화 가이드를 활용한 접근성 중심 학습 경험 설계 |
-
-### 02. Build & Engineering Projects
-
-개인 또는 팀으로 제품을 기획하고 직접 개발·배포하며 기술적 실행력을 보여주는 프로젝트입니다.
-
-#### Focus Quest · Pixel Pomodoro Adventure
-
-> 픽셀 친구와 함께 집중 시간을 작은 모험으로 바꾸는 반응형 포모도로 타이머
-
-| Product | Product Story |
+| Product | Product story |
 |---|---|
-| <img src="https://raw.githubusercontent.com/hoya0328/focus-quest/main/public/characters/momo-hiking.png" width="160" alt="Focus Quest의 모모" /> | **Problem** · 공부할 때 휴대폰을 강제로 차단하지 않고도 자연스럽게 멀리할 수 있을까?<br><br>**Solution** · 캐릭터 모험, 전체 화면 집중 경험과 실시간 생성 BGM을 결합해 타이머를 바라보는 시간을 즐거운 몰입 경험으로 설계했습니다.<br><br>**My Focus** · Product Planning · UX Flow · MVP Scoping · Prototyping · Responsive Web · Deployment<br><br>[Live Demo](https://hoya0328.github.io/focus-quest/) · [Repository](https://github.com/hoya0328/focus-quest) |
+| <img src="https://raw.githubusercontent.com/hoya0328/MoneyGun/main/apps/web/public/brand/moneygun-logo.svg" width="150" alt="MoneyGun logo" /> | **Problem** · 여러 투자 신호와 주문 판단을 한 사람이 일관되게 감시하기 어렵습니다.<br><br>**Solution** · 뉴스·차트·찬성·반대·리스크 직원이 협업하고, 결정적 Execution Guardian만 주문 권한을 갖는 개인용 AI 투자회사 운영 시스템을 만들었습니다.<br><br>**My focus** · Product System · Multi-Agent UX · Deterministic Risk · FastAPI · React · Live Operations<br><br>[Repository](https://github.com/hoya0328/MoneyGun) |
 
-#### GachonGrow
+### FLICK · Emotion-first Film Journal
 
-> 학생의 프로젝트 경험과 포트폴리오를 다음 성장으로 연결하는 피드백 커뮤니티
+| Product | Product story |
+|---|---|
+| <img src="https://raw.githubusercontent.com/hoya0328/flick/main/docs/assets/flick-github-banner.svg" width="260" alt="FLICK banner" /> | **Problem** · 별점만으로는 감상이 사라지고 장문 리뷰는 시작하기 어렵습니다.<br><br>**Solution** · 감정 기반 영화 발견, Light/Core 기록, AI 편집 보조와 설명 가능한 취향 인사이트를 하나의 반복 가능한 루프로 연결했습니다.<br><br>**My focus** · Product Planning · Responsive UX · Privacy by Default · Supabase RLS · Expo · AI Safety<br><br>[Live Beta](https://flick-film-journal--beta.expo.app) · [Repository](https://github.com/hoya0328/flick) |
 
-| Product Problem | Build Scope | Product Focus |
+### Focus Quest · Pixel Pomodoro Adventure
+
+| Product | Product story |
+|---|---|
+| <img src="https://raw.githubusercontent.com/hoya0328/focus-quest/main/public/characters/momo-hiking.png" width="150" alt="Focus Quest character" /> | **Problem** · 생산성 도구는 효율적이지만 매일 다시 열 만큼 애착이 생기기 어렵습니다.<br><br>**Solution** · 캐릭터 모험, 전체 화면 집중 경험과 브라우저 생성 BGM을 결합해 포모도로를 작은 완주 경험으로 바꿨습니다.<br><br>**My focus** · Product Concept · Pixel UX · PWA · Local/Cloud State · Responsive Web · Deployment<br><br>[Live Demo](https://focus-quest.hoya0328.workers.dev) · [Repository](https://github.com/hoya0328/focus-quest) |
+
+### PARALLEL · Explainable Photo Matching
+
+| Product | Product story |
+|---|---|
+| <img src="https://raw.githubusercontent.com/hoya0328/parallel-photo-match/main/assets/parallel-mark.svg" width="150" alt="PARALLEL logo" /> | **Problem** · 개인 사진 기록은 혼자 끝나기 쉽고 기존 SNS는 노출과 관계 관리의 피로가 큽니다.<br><br>**Solution** · 하루 한 장의 사진을 최대 7일 안에 닮은 순간과 1:1로 연결하고, 장면·색감·구도 중 실제 매칭 근거를 설명하는 폐쇄형 베타를 설계했습니다.<br><br>**My focus** · Product Discovery · AI Evaluation · Privacy · MVP Scoping · Team Roadmap<br><br>[Product Blueprint](https://github.com/hoya0328/parallel-photo-match) |
+
+## Product design work
+
+| Project | User problem | Product direction |
 |---|---|---|
-| 학생들이 프로젝트와 포트폴리오를 공유하고 서로 피드백하기 어려운 문제 | React · TypeScript · Node.js · Express.js · PostgreSQL · Supabase 기반 Full-Stack 서비스 | 커뮤니티 핵심 구조 · 사용자 흐름 · 인증 · 프로젝트 및 포트폴리오 공유 경험 |
+| **Plantmate** | 1인 가구가 환경과 취향에 맞는 식물을 고르고 관리하기 어려움 | 추천 테스트에서 커머스와 구독까지 이어지는 사용자 여정 |
+| **TitchTitch** | 디지털 약자가 실제 키오스크 앞에서 느끼는 부담과 반복 학습의 어려움 | 가상 시뮬레이션과 개인화 가이드를 활용한 접근성 중심 경험 |
+| **GachonGrow** | 학생의 프로젝트 경험과 포트폴리오가 다음 성장으로 연결되기 어려움 | 피드백 커뮤니티, 인증과 프로젝트·포트폴리오 공유 구조 |
 
-## Product Capabilities
+## How I work
 
-### Product & Strategy
+| Product thinking | Technical fluency | Delivery & operations |
+|---|---|---|
+| 사용자 문제 정의<br>핵심 가치와 비목표<br>MVP·지표·리스크 | TypeScript·React·Python<br>API·DB·인증·AI 경계<br>결정적 규칙과 테스트 | 반응형 프로토타입<br>CI·배포·운영 점검<br>피드백 기반 반복 개선 |
 
-`User Problem Definition` · `Product Strategy` · `UX Flow` · `MVP Scoping` · `Prototyping` · `Business Model` · `IR Pitch`
+### Current toolkit
 
-### Development
+`Product Strategy` · `UX Flow` · `MVP Scoping` · `AI Service Design` · `TypeScript` · `React` · `React Native` · `Next.js` · `Python` · `FastAPI` · `PostgreSQL` · `Supabase` · `Docker` · `GitHub Actions`
 
-`JavaScript` · `TypeScript` · `React` · `Vite` · `Node.js` · `Express.js` · `PostgreSQL` · `Supabase` · `Git`
+## Principles
 
-### AI & Technical Exploration
-
-`AI Service Planning` · `AI-Assisted Building` · `Python` · `AWS` · `Docker` · `Terraform`
-
-## What I Bring
-
-- **문제를 제품 언어로 바꾸는 힘** — 막연한 아이디어를 사용자 문제, 핵심 가치와 기능 우선순위로 구조화합니다.
-- **기획과 개발을 연결하는 기술 이해도** — 구현 가능성을 고려해 개발자와 구체적으로 소통하고 직접 프로토타입을 만듭니다.
-- **사용자·비즈니스·기술을 함께 보는 관점** — 좋은 경험과 지속 가능한 서비스 구조를 동시에 고민합니다.
-- **끝까지 결과물로 만드는 실행력** — 기획서에서 멈추지 않고 사용 가능한 MVP와 배포까지 연결합니다.
-
-## Activities
-
-- **G.B.P AI Study Club** — AI 기술을 학습하고 제품과 서비스에 적용할 수 있는 가능성을 탐색
-- **Hackathon & Project Activities** — 제한된 시간 안에서 문제를 정의하고 팀과 함께 서비스 아이디어를 구체화
+- **문제를 제품 언어로 바꿉니다.** 기능보다 사용자가 겪는 문제와 성공 신호부터 정의합니다.
+- **AI와 결정적 규칙의 경계를 설계합니다.** 생성 모델이 잘하는 일과 권한을 가져서는 안 되는 일을 분리합니다.
+- **작동하는 세로 슬라이스를 빠르게 만듭니다.** 기획 문서에서 멈추지 않고 실제 사용자 흐름으로 검증합니다.
+- **운영까지 제품의 일부로 봅니다.** 보안, 비용, 관측, 백업과 복구 가능성을 함께 다룹니다.
 
 ## Contact
 
