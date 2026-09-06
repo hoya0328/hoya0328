@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/portfolio-hero.svg" width="100%" alt="HOYA — 기획의 이유부터, 실제로 쓰이는 서비스까지" />
+  <img src="./assets/portfolio-hero.png" width="100%" alt="HOYA — 기획의 이유부터, 실제로 쓰이는 서비스까지" />
 </p>
 
 <p align="center">
@@ -16,12 +16,19 @@
 
 이곳에는 직접 기획하고 구현을 이어가는 서비스와 그 과정에서 내린 설계 결정을 정리했습니다. AI 개발 도구도 활용하고 있으며, 프로젝트별 구현 범위와 아직 검증이 필요한 부분은 각 저장소에 구분해 두었습니다.
 
+<p align="center">
+  <strong>문제 정의</strong>&nbsp;&nbsp;→&nbsp;&nbsp;
+  <strong>서비스 설계</strong>&nbsp;&nbsp;→&nbsp;&nbsp;
+  <strong>개발과 검증</strong>&nbsp;&nbsp;→&nbsp;&nbsp;
+  <strong>운영과 개선</strong>
+</p>
+
 ## Selected projects
 
 ### 01. MoneyGun · 개인용 투자 자동화 시스템
 
 <a href="https://github.com/hoya0328/MoneyGun">
-  <img src="https://raw.githubusercontent.com/hoya0328/MoneyGun/main/docs/assets/portfolio-banner.svg" width="100%" alt="MoneyGun — 작은 투자회사의 판단 과정을 한눈에" />
+  <img src="https://raw.githubusercontent.com/hoya0328/MoneyGun/main/docs/assets/portfolio-banner.png" width="100%" alt="MoneyGun — 작은 투자회사의 판단 과정을 한눈에" />
 </a>
 
 자동매매가 무엇을 근거로 판단하고, 어떤 조건에서 주문을 멈추는지 직접 이해할 수 있는 서비스를 만들고 있습니다. 공시·차트·찬반 검토·위험 관리 역할을 픽셀 직원으로 표현해 복잡한 상태를 하나의 사무실에서 살펴볼 수 있도록 구성했습니다.
@@ -37,7 +44,7 @@
 ### 02. FLICK · 감정에서 시작하는 영화 기록
 
 <a href="https://github.com/hoya0328/flick">
-  <img src="https://raw.githubusercontent.com/hoya0328/flick/main/docs/assets/portfolio-banner.svg" width="100%" alt="FLICK — 발견은 가볍게, 감상은 오래 남도록" />
+  <img src="https://raw.githubusercontent.com/hoya0328/flick/main/docs/assets/portfolio-banner.png" width="100%" alt="FLICK — 발견은 가볍게, 감상은 오래 남도록" />
 </a>
 
 별점만 남기기에는 아쉽고, 매번 긴 리뷰를 쓰기에는 부담스러운 순간에서 출발했습니다. 감정 키워드로 영화를 발견하고, Light와 Core 중 상황에 맞는 방식으로 기록한 뒤, 캘린더와 취향 리포트에서 다시 꺼내볼 수 있도록 만들었습니다.
@@ -53,7 +60,7 @@
 ### 03. Focus Quest · 집중을 이어가는 작은 모험
 
 <a href="https://github.com/hoya0328/focus-quest">
-  <img src="https://raw.githubusercontent.com/hoya0328/focus-quest/main/docs/assets/portfolio-banner.svg" width="100%" alt="Focus Quest — 오늘의 집중이 작은 모험이 되도록" />
+  <img src="https://raw.githubusercontent.com/hoya0328/focus-quest/main/docs/assets/portfolio-banner.png" width="100%" alt="Focus Quest — 오늘의 집중이 작은 모험이 되도록" />
 </a>
 
 집중을 강제하기보다 다시 돌아오고 싶은 화면을 만들고 싶었습니다. 등산·수영·낚시를 떠나는 캐릭터와 함께 시간을 보내고, 도중에 멈추더라도 더 짧은 목표로 다시 시작할 수 있는 포모도로 서비스입니다.
