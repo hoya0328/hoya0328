@@ -98,21 +98,48 @@ AI 영상 스타트업에서 시스템 엔지니어로 근무했습니다. 이 �
 
 AI 개발 도구를 구현과 검토에 활용합니다. 프로젝트의 문제 정의, 우선순위와 설계 기준을 정하고, 결과물의 동작과 제약을 확인하는 과정까지 제 작업 범위로 다룹니다.
 
-## Technical Toolkit
+## Tech Stack
 
-**Frontend & Experience**
+**Frontend & Mobile**
 
-TypeScript · React · React Native · Expo · Next.js · Phaser · PWA
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-20252B?style=for-the-badge&amp;logo=typescript&amp;logoColor=60A5FA" height="30" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-20252B?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" height="30" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-20252B?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=FFFFFF" height="30" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React_Native-20252B?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" height="30" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-20252B?style=for-the-badge&amp;logo=expo&amp;logoColor=FFFFFF" height="30" alt="Expo" />
+  <img src="https://img.shields.io/badge/Phaser-20252B?style=for-the-badge" height="30" alt="Phaser" />
+  <img src="https://img.shields.io/badge/PWA-20252B?style=for-the-badge&amp;logo=pwa&amp;logoColor=C4B5FD" height="30" alt="Progressive Web App" />
+</p>
 
 **Backend & Data**
 
-Python · FastAPI · PostgreSQL · SQLite · Supabase
+<p>
+  <img src="https://img.shields.io/badge/Python-20252B?style=for-the-badge&amp;logo=python&amp;logoColor=FFD166" height="30" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-20252B?style=for-the-badge&amp;logo=fastapi&amp;logoColor=5EEAD4" height="30" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/PostgreSQL-20252B?style=for-the-badge&amp;logo=postgresql&amp;logoColor=93C5FD" height="30" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQLite-20252B?style=for-the-badge&amp;logo=sqlite&amp;logoColor=7DD3FC" height="30" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Supabase-20252B?style=for-the-badge&amp;logo=supabase&amp;logoColor=3ECF8E" height="30" alt="Supabase" />
+</p>
+
+**AI & External APIs**
+
+<p>
+  <img src="https://img.shields.io/badge/Gemini-20252B?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=8AB4F8" height="30" alt="Google Gemini API" />
+  <img src="https://img.shields.io/badge/TMDB-20252B?style=for-the-badge&amp;logo=themoviedatabase&amp;logoColor=01D277" height="30" alt="TMDB API" />
+  <img src="https://img.shields.io/badge/OpenDART-20252B?style=for-the-badge" height="30" alt="OpenDART 공시 API" />
+  <img src="https://img.shields.io/badge/Kiwoom_REST_API-20252B?style=for-the-badge" height="30" alt="Kiwoom REST API" />
+</p>
 
 **Delivery & Operations**
 
-Git · GitHub Actions · Cloudflare Workers · 로컬 운영 자동화
+<p>
+  <img src="https://img.shields.io/badge/Git-20252B?style=for-the-badge&amp;logo=git&amp;logoColor=F97360" height="30" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-20252B?style=for-the-badge&amp;logo=githubactions&amp;logoColor=60A5FA" height="30" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-20252B?style=for-the-badge&amp;logo=cloudflareworkers&amp;logoColor=FBBF24" height="30" alt="Cloudflare Workers" />
+</p>
 
-위 기술은 공개 프로젝트에 사용한 도구입니다. 각 저장소에서 적용 범위, 선택 배경과 설계 제약을 확인할 수 있습니다.
+<sub>공개 프로젝트에서 사용한 기술입니다. 적용 범위와 설계 결정은 각 저장소에 정리했습니다.</sub>
 
 <details>
 <summary><strong>그 외에 기획한 서비스</strong></summary>
