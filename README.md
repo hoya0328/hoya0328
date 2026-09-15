@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/portfolio-hero.png" width="100%" alt="조병호 HOYA | Product & Engineering | 문제를 정의하고, 제품을 만들고, 운영으로 검증합니다." />
+  <img src="./assets/portfolio-hero.png" width="100%" alt="조병호 HOYA | Product Strategy · AI Engineering | Turning complex problems into useful products." />
 </p>
 
 <p align="center">
@@ -24,12 +24,6 @@ AI 영상 스타트업 **(주)메이아이에서 약 40개월간 System Engineer
 </p>
 
 ## Selected Projects
-
-| 프로젝트 | 해결하려는 문제 | 핵심 설계 | 공개 형태 |
-| :--- | :--- | :--- | :--- |
-| [**Signal Guild**](https://github.com/hoya0328/signal-guild) | 투자 자동화의 판단 근거와 실행 상태 파악 | 분석·주문 권한 분리, 주문 대사와 감사 기록 | 로컬 파일럿 |
-| [**FLICK**](https://github.com/hoya0328/flick) | 영화 감상을 기록하고 다시 꺼내보는 부담 | Light/Core 기록, 사용자 검토형 AI, 개인 기록 권한 | 웹 베타 |
-| [**Focus Quest**](https://github.com/hoya0328/focus-quest) | 집중을 중단한 뒤 다시 시작하기 어려운 경험 | 복귀 흐름, 타이머 상태 분리, 게스트·계정 동기화 | 웹 · PWA |
 
 ### 01. Signal Guild · 개인용 AI 투자 운영 시스템
 
