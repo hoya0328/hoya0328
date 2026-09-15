@@ -1,21 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title description">
-  <title id="title">HOYA | Product &amp; Engineering</title>
-  <desc id="description">조병호. 문제를 정의하고, 제품을 만들고, 운영으로 검증합니다. Signal Guild, FLICK, Focus Quest.</desc>
-  <rect width="1200" height="440" fill="#F5F7FA"/>
-  <g font-family="Segoe UI,Malgun Gothic,Arial,sans-serif" letter-spacing="0">
-    <text x="56" y="52" font-size="16" font-weight="600" fill="#505968">PRODUCT &amp; ENGINEERING</text>
-    <text x="1144" y="52" text-anchor="end" font-size="16" fill="#505968">BYEONGHO CHO / PORTFOLIO</text>
-    <path d="M56 74H1144" stroke="#CFD4DC"/>
-    <text x="48" y="230" font-size="158" font-weight="800" fill="#20242B">HOYA<tspan fill="#ED5364">.</tspan></text>
-    <text x="594" y="162" font-size="32" font-weight="700" fill="#20242B">문제를 정의하고, 제품을 만들고,</text>
-    <text x="594" y="208" font-size="32" font-weight="700" fill="#20242B">운영으로 검증합니다.</text>
-    <text x="594" y="253" font-size="18" fill="#505968">System Engineering → Product Development</text>
-    <text x="56" y="302" font-size="19" fill="#505968">조병호 / 시스템 운영 경험을 제품의 구조와 사용자 경험으로 연결합니다.</text>
-    <rect y="354" width="400" height="86" fill="#20242B"/>
-    <rect x="400" y="354" width="400" height="86" fill="#E82E50"/>
-    <rect x="800" y="354" width="400" height="86" fill="#AFE8EC"/>
-    <text x="56" y="405" font-size="23" font-weight="600" fill="#D6F389">01 / Signal Guild</text>
-    <text x="436" y="405" font-size="23" font-weight="600" fill="#FFFFFF">02 / FLICK</text>
-    <text x="836" y="405" font-size="23" font-weight="600" fill="#193A42">03 / Focus Quest</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="2172" height="724" viewBox="0 0 2172 724" role="img" aria-labelledby="title description">
+  <title id="title">HOYA | Product Strategy · AI Engineering</title>
+  <desc id="description">Byeongho Cho. Turning complex problems into useful products. Graphite, optical glass and brushed titanium personal identity banner.</desc>
+  <image href="./portfolio-hero.png" width="2172" height="724"/>
 </svg>
