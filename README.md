@@ -1,20 +1,20 @@
 <p align="center">
-  <img src="./assets/portfolio-hero.png" width="100%" alt="HOYA — 기획의 이유부터, 실제로 쓰이는 서비스까지" />
+  <img src="./assets/portfolio-hero.png" width="100%" alt="조병호 HOYA | Product & Engineering | 문제를 정의하고, 제품을 만들고, 운영으로 검증합니다." />
 </p>
 
 <p align="center">
-  <a href="https://letshoya.tistory.com/"><img src="https://img.shields.io/badge/Engineering_Notes-Tistory-167452?style=flat-square" alt="기술 블로그" /></a>
-  <a href="mailto:letshoya@naver.com"><img src="https://img.shields.io/badge/Contact-letshoya%40naver.com-315b46?style=flat-square" alt="이메일" /></a>
-  <img src="https://img.shields.io/badge/Focus-Product_%26_Engineering-658c36?style=flat-square" alt="프로덕트 기획과 개발" />
+  <a href="https://letshoya.tistory.com/"><img src="https://img.shields.io/badge/Tistory-Engineering_Notes-EB531F?style=flat-square&amp;logo=tistory&amp;logoColor=white" alt="Tistory 기술 블로그" /></a>
+  <a href="https://www.linkedin.com/in/%EB%B3%91%ED%98%B8-%EC%A1%B0-393a73240/"><img src="https://img.shields.io/badge/LinkedIn-Byeongho_Cho-0A66C2?style=flat-square" alt="LinkedIn 조병호" /></a>
+  <a href="mailto:letshoya@naver.com"><img src="https://img.shields.io/badge/Email-letshoya%40naver.com-24292F?style=flat-square" alt="이메일로 연락하기" /></a>
 </p>
 
-## 안녕하세요, HOYA입니다.
+## 조병호 | Product & Engineering
 
-사용자의 불편을 발견하고, 그 문제를 실제로 사용할 수 있는 서비스로 구체화하는 일을 좋아합니다. 컴퓨터공학을 전공했고, AI 영상 스타트업에서 약 40개월간 System Engineer로 일했습니다.
+**시스템 운영 경험을 바탕으로, 사용자 문제를 서비스의 구조와 동작으로 구체화합니다.**
 
-지금은 서비스 기획과 개발을 연결하는 프로젝트를 만들고 있습니다. 기능이 동작하는 것에서 한 걸음 더 나아가, **사용자가 이해하기 쉬운 화면인지, 예외 상황에서도 믿고 사용할 수 있는지, 다음 개선을 위한 기록이 남는지**를 함께 고민합니다.
+AI 영상 스타트업 **(주)메이아이에서 약 40개월간 System Engineer로 근무**했습니다. 운영 현장에서 쌓은 관점을 개인 프로젝트로 확장해, 문제 정의와 사용자 흐름 설계부터 프론트엔드·API 구현, 데이터 관리와 운영 문서화까지 연결하고 있습니다.
 
-이곳에는 직접 기획하고 구현을 이어가는 서비스와 그 과정에서 내린 설계 결정을 정리했습니다. AI 개발 도구도 활용하고 있으며, 프로젝트별 구현 범위와 아직 검증이 필요한 부분은 각 저장소에 구분해 두었습니다.
+관심을 두는 지점은 명확합니다. **사용자가 이해할 수 있는 인터페이스, 실패 후 복구할 수 있는 상태 관리, 판단 근거를 추적할 수 있는 시스템**입니다. 아래 세 프로젝트에는 이러한 기준을 서로 다른 제품에 적용한 과정과 설계 결정을 담았습니다.
 
 <p align="center">
   <strong>문제 정의</strong>&nbsp;&nbsp;→&nbsp;&nbsp;
@@ -23,19 +23,25 @@
   <strong>운영과 개선</strong>
 </p>
 
-## Selected projects
+## Selected Projects
+
+| 프로젝트 | 해결하려는 문제 | 핵심 설계 | 공개 형태 |
+| :--- | :--- | :--- | :--- |
+| [**Signal Guild**](https://github.com/hoya0328/signal-guild) | 투자 자동화의 판단 근거와 실행 상태 파악 | 분석·주문 권한 분리, 주문 대사와 감사 기록 | 로컬 파일럿 |
+| [**FLICK**](https://github.com/hoya0328/flick) | 영화 감상을 기록하고 다시 꺼내보는 부담 | Light/Core 기록, 사용자 검토형 AI, 개인 기록 권한 | 웹 베타 |
+| [**Focus Quest**](https://github.com/hoya0328/focus-quest) | 집중을 중단한 뒤 다시 시작하기 어려운 경험 | 복귀 흐름, 타이머 상태 분리, 게스트·계정 동기화 | 웹 · PWA |
 
 ### 01. Signal Guild · 개인용 AI 투자 운영 시스템
 
 <a href="https://github.com/hoya0328/signal-guild">
-  <img src="https://raw.githubusercontent.com/hoya0328/signal-guild/main/docs/assets/portfolio-banner.png" width="100%" alt="Signal Guild — 여러 시선이 모여 하나의 투자 결정을 만듭니다" />
+  <img src="./assets/signal-guild.png" width="100%" alt="Signal Guild: 픽셀 오피스에서 살펴보는 분석 역할과 실행 상태" />
 </a>
 
-자동매매가 무엇을 근거로 판단하고, 어떤 조건에서 주문을 멈추는지 직접 이해할 수 있는 서비스를 만들고 있습니다. 공시·차트·찬반 검토·위험 관리 역할을 픽셀 길드원으로 표현해 복잡한 상태를 하나의 오피스에서 살펴볼 수 있도록 구성했습니다.
+**자동화된 판단을 사람이 이해하고 통제할 수 있도록 설계한 개인용 투자 운영 시스템입니다.** 공시·차트·찬반 검토·위험 관리 역할을 픽셀 오피스로 표현하고, 판단 근거와 주문 차단 사유를 운영 화면에서 확인하도록 구성했습니다.
 
-- **기획의 중심:** 매매 결과뿐 아니라 판단 근거, 차단 이유, 운영 상태를 확인할 수 있는 경험입니다.
-- **설계에서 다룬 문제:** 분석과 실제 주문 권한을 분리하고, 불확실한 주문은 재전송하기 전에 증권사 기록과 대조하도록 했습니다.
-- **현재 단계:** 한국 주식 기반의 개인용 로컬 운용·검증 단계입니다. 공개 저장소의 기본 설정은 실주문 비활성화이며, 수익 성과를 입증한 서비스는 아닙니다.
+- **담당 범위:** 제품 기획, 역할 기반 화면 설계, React 운영 UI, FastAPI·SQLite 기반 데이터와 실행 흐름 구현.
+- **핵심 설계:** Execution Guardian에 주문 권한을 모으고, 불확실한 응답은 `UNKNOWN`으로 보존해 증권사 기록과 대조합니다. 판단·주문·체결 이력은 추적 가능한 데이터로 관리합니다.
+- **현재 상태:** 한국 주식 기반 로컬 파일럿. 공개 기본값은 실주문 비활성화이며, 전략 성과와 장애 복구 품질은 계속 검증하고 있습니다.
 
 `React` `TypeScript` `Python` `FastAPI` `SQLite` `Kiwoom REST API`
 
@@ -44,14 +50,14 @@
 ### 02. FLICK · 감정에서 시작하는 영화 기록
 
 <a href="https://github.com/hoya0328/flick">
-  <img src="https://raw.githubusercontent.com/hoya0328/flick/main/docs/assets/portfolio-banner.png" width="100%" alt="FLICK — 발견은 가볍게, 감상은 오래 남도록" />
+  <img src="./assets/flick.png" width="100%" alt="FLICK: 감정으로 발견하고 Light와 Core로 기록하는 영화 저널" />
 </a>
 
-별점만 남기기에는 아쉽고, 매번 긴 리뷰를 쓰기에는 부담스러운 순간에서 출발했습니다. 감정 키워드로 영화를 발견하고, Light와 Core 중 상황에 맞는 방식으로 기록한 뒤, 캘린더와 취향 리포트에서 다시 꺼내볼 수 있도록 만들었습니다.
+**영화 발견부터 감상 기록, 취향 회고까지 연결하는 영화 저널입니다.** 짧게 남기는 Light와 깊이 정리하는 Core를 제공해 기록의 진입 부담을 낮추고, 축적한 감상을 캘린더와 취향 리포트로 다시 탐색하도록 설계했습니다.
 
-- **기획의 중심:** 발견 → 감상 → 기록 → 회고 → 재발견이 이어지는 사용 흐름입니다.
-- **설계에서 다룬 문제:** AI는 질문과 초안 정리만 돕고, 저장·공개는 사용자가 결정합니다. 비공개 기본값과 데이터베이스 권한 검사를 함께 적용했습니다.
-- **현재 단계:** 반응형 웹 베타를 공개했습니다. 네이티브 배포와 계정 경계의 최종 통합 검증은 다음 과제로 남겨두었습니다.
+- **담당 범위:** 제품 흐름과 기록 모드 기획, Expo 기반 앱·웹 구현, Supabase 인증·데이터 설계, TMDB·Gemini 연동.
+- **핵심 설계:** AI 보조와 사용자 확정을 분리하고, 비공개 기본값·데이터베이스 접근 정책·로컬 초안 복구를 적용했습니다.
+- **현재 상태:** 반응형 웹 베타 공개. 네이티브 배포와 계정 간 접근 경계의 최종 통합 검증을 후속 과제로 관리합니다.
 
 `Expo` `React Native` `TypeScript` `Supabase` `TMDB` `Gemini`
 
@@ -60,29 +66,45 @@
 ### 03. Focus Quest · 집중을 이어가는 작은 모험
 
 <a href="https://github.com/hoya0328/focus-quest">
-  <img src="https://raw.githubusercontent.com/hoya0328/focus-quest/main/docs/assets/portfolio-banner.png" width="100%" alt="Focus Quest — 오늘의 집중이 작은 모험이 되도록" />
+  <img src="./assets/focus-quest.png" width="100%" alt="Focus Quest: 등산·수영·낚시 모험으로 표현하는 집중과 복귀 경험" />
 </a>
 
-집중을 강제하기보다 다시 돌아오고 싶은 화면을 만들고 싶었습니다. 등산·수영·낚시를 떠나는 캐릭터와 함께 시간을 보내고, 도중에 멈추더라도 더 짧은 목표로 다시 시작할 수 있는 포모도로 서비스입니다.
+**집중 시간의 흐름을 픽셀 모험으로 보여주는 포모도로 서비스입니다.** 등산·수영·낚시 장면과 타이머를 연결하고, 중단 이후에는 더 짧은 목표로 돌아올 수 있는 Recovery Quest를 설계했습니다.
 
-- **기획의 중심:** 완주 횟수만큼이나 중단 이후의 복귀 경험을 중요하게 다룹니다.
-- **설계에서 다룬 문제:** 타이머와 모험 장면의 상태를 연결하고, 새로고침 복구·게스트 저장·로그인 동기화의 경계를 나눴습니다.
-- **현재 단계:** 웹·PWA를 공개했습니다. 저장소에 추가된 일부 기능의 실제 상호작용 QA와 배포 상태는 인수인계 문서에 별도로 기록합니다.
+- **담당 범위:** 집중·중단·복귀 흐름 기획, React UI와 Phaser 장면 구현, 타이머·저장 상태 설계, PWA 구성.
+- **핵심 설계:** 타이머 규칙과 화면 연출을 분리하고, 새로고침 복구·게스트 저장·계정 동기화의 책임을 나눴습니다.
+- **현재 상태:** 웹·PWA 공개. 브라우저별 알림과 작은 타이머, 다중 계정 캠프의 상호작용 검증을 이어가고 있습니다.
 
 `Next.js` `React` `TypeScript` `Phaser` `Supabase` `Cloudflare Workers`
 
 [서비스 사용해 보기 →](https://focus-quest.hoya0328.workers.dev) · [저장소와 설계](https://github.com/hoya0328/focus-quest)
 
-## 프로젝트를 진행하는 방식
+## Experience & Education
+
+**(주)메이아이 · System Engineer · 약 40개월**
+
+AI 영상 스타트업에서 시스템 엔지니어로 근무했습니다. 이 경험을 바탕으로 프로젝트에서도 운영 상태의 가시성, 오류 발생 후 복구, 변경 이력과 문서화를 중요하게 다룹니다.
+
+**가천대학교 컴퓨터공학과 · 졸업**
+
+컴퓨터공학 전공을 바탕으로 서비스의 화면·데이터·서버 구조를 함께 이해하고, 개인 프로젝트에서 기획·구현·운영을 연결하고 있습니다.
+
+**세명컴퓨터고등학교 · 졸업**
+
+컴퓨터 분야를 진로로 구체화한 출발점으로, 이후 전공 학습과 시스템 엔지니어 경력으로 이어졌습니다.
+
+## Working Principles
 
 | 단계 | 중요하게 생각하는 것 |
 | :--- | :--- |
-| 문제 정의 | 어떤 순간에 누가 불편한지, 기존 방식에서 무엇이 부족한지 먼저 정리합니다. |
-| 흐름과 범위 설계 | 핵심 사용 흐름과 MVP를 정하고, 이번에 만들지 않을 기능도 함께 구분합니다. |
-| 구현과 검증 | 정상 흐름뿐 아니라 빈 화면, 실패, 복구, 권한 경계까지 확인합니다. |
-| 운영과 개선 | 사용 기록과 오류를 바탕으로 다음 우선순위를 정하고, 결정의 이유를 문서에 남깁니다. |
+| 문제 정의 | 사용자·상황·불편을 구체화하고, 해결하려는 문제를 한 문장으로 정리합니다. |
+| 흐름과 범위 설계 | 핵심 사용 흐름과 최소 구현 범위, 완료 기준을 먼저 정합니다. |
+| 구현과 검증 | 정상 동작과 함께 빈 상태, 실패, 재시도, 복구와 접근 권한을 검토합니다. |
+| 운영과 개선 | 구현 상태와 검증 결과를 구분하고, 설계 결정과 다음 과제를 문서로 남깁니다. |
 
-## 프로젝트에 사용한 기술
+AI 개발 도구를 구현과 검토에 활용합니다. 프로젝트의 문제 정의, 우선순위와 설계 기준을 정하고, 결과물의 동작과 제약을 확인하는 과정까지 제 작업 범위로 다룹니다.
+
+## Technical Toolkit
 
 **Frontend & Experience**
 
@@ -96,7 +118,7 @@ Python · FastAPI · PostgreSQL · SQLite · Supabase
 
 Git · GitHub Actions · Cloudflare Workers · 로컬 운영 자동화
 
-도구의 개수보다는 서비스에 필요한 이유와 운영 부담을 기준으로 기술을 선택하려고 합니다. 각 저장소의 README와 설계 문서에 선택 배경과 현재 제약을 함께 정리했습니다.
+위 기술은 공개 프로젝트에 사용한 도구입니다. 각 저장소에서 적용 범위, 선택 배경과 설계 제약을 확인할 수 있습니다.
 
 <details>
 <summary><strong>그 외에 기획한 서비스</strong></summary>
@@ -113,6 +135,8 @@ Git · GitHub Actions · Cloudflare Workers · 로컬 운영 자동화
 
 ---
 
-기획과 개발 과정에서 나누고 싶은 이야기가 있다면 편하게 연락해 주세요.
+## Contact
 
-[기술 블로그](https://letshoya.tistory.com/) · [letshoya@naver.com](mailto:letshoya@naver.com)
+사용자 경험과 시스템 운영을 함께 고민하는 제품 개발에 관심이 있습니다.
+
+[기술 블로그](https://letshoya.tistory.com/) · [LinkedIn](https://www.linkedin.com/in/%EB%B3%91%ED%98%B8-%EC%A1%B0-393a73240/) · [letshoya@naver.com](mailto:letshoya@naver.com)
