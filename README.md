@@ -1,7 +1,5 @@
-<h1 align="center">조병호 | AI Product Engineer</h1>
-
 <p align="center">
-  <strong>AI 영상 스타트업에서 현장 시스템을 운영한 경험으로, 사용자 문제를 동작하는 서비스까지 만듭니다.</strong>
+  <img src="./assets/profile-hero.svg" width="100%" alt="조병호 | AI Product Engineer. 현장 시스템 운영 경험으로, 사용자 문제를 동작하는 서비스까지 만듭니다. FLICK, Focus Quest, VEREUM" />
 </p>
 
 <p align="center">
