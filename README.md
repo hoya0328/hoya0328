@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-hero.svg" width="100%" alt="조병호 | AI Product Engineer. 현장 시스템 운영 경험으로, 사용자 문제를 동작하는 서비스까지 만듭니다. FLICK, Focus Quest, VEREUM" />
+  <img src="./assets/profile-hero.svg" width="100%" alt="사용자 문제를 동작하는 서비스까지 만드는 AI 프로덕트 엔지니어 조병호입니다. 메이아이 System Engineer 2020.09–2024.03, FLICK, Focus Quest, VEREUM" />
 </p>
 
 <p align="center">
