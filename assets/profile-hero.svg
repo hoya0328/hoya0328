@@ -1,10 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="360" viewBox="0 0 1600 360" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440" role="img" aria-labelledby="t d">
   <title id="t">조병호 | AI 프로덕트 엔지니어</title>
-  <desc id="d">사용자 문제를 동작하는 서비스까지 만드는 AI 프로덕트 엔지니어 조병호입니다. 메이아이 System Engineer 2020.09–2024.03. FLICK, Focus Quest, VEREUM.</desc>
-  <rect width="1600" height="360" rx="28" fill="#F2F4F6"/>
+  <desc id="d">사용자 문제를 동작하는 서비스까지 만드는 AI 프로덕트 엔지니어 조병호입니다. 세 개의 블루 도형은 대표 프로젝트 FLICK, Focus Quest, VEREUM을 뜻합니다.</desc>
+  <defs>
+    <radialGradient id="bgGlow" cx="0.78" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#1d4ed8" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#1d4ed8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- 위쪽 납작한 타원: 선명한 블루 -->
+    <radialGradient id="gTop" cx="0.35" cy="0.3" r="0.85">
+      <stop offset="0" stop-color="#7fb8ff"/>
+      <stop offset="0.55" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#1e4fd6"/>
+    </radialGradient>
+    <!-- 왼쪽 아래: 밝은 하늘색 -->
+    <linearGradient id="gLeft" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#e9f7ff"/>
+      <stop offset="0.5" stop-color="#9fd3ff"/>
+      <stop offset="1" stop-color="#4f9bff"/>
+    </linearGradient>
+    <!-- 오른쪽 아래: 깊은 블루 -->
+    <linearGradient id="gRight" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#6aa6ff"/>
+      <stop offset="0.5" stop-color="#2f6df0"/>
+      <stop offset="1" stop-color="#1b3fbf"/>
+    </linearGradient>
+    <!-- 유리 구 -->
+    <radialGradient id="gSphere" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#e4f4ff" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#5ea4ff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#1d4ed8" stop-opacity="0.9"/>
+    </radialGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="blur6" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="440" rx="28" fill="#000000"/>
+  <rect width="1600" height="440" rx="28" fill="url(#bgGlow)"/>
+
+  <!-- 3D 도형: 프로젝트 세 개 -->
+  <g>
+    <!-- 바닥 그림자/반사광 -->
+    <ellipse cx="1250" cy="392" rx="190" ry="18" fill="#2563eb" opacity="0.35" filter="url(#soft)"/>
+
+    <!-- 위: FLICK -->
+    <g>
+      <ellipse cx="1252" cy="128" rx="122" ry="66" fill="url(#gTop)"/>
+      <ellipse cx="1222" cy="108" rx="64" ry="20" fill="url(#shine)" opacity="0.55" filter="url(#blur6)"/>
+    </g>
+
+    <!-- 왼쪽 아래: Focus Quest -->
+    <g transform="rotate(-38 1160 288)">
+      <ellipse cx="1160" cy="288" rx="62" ry="118" fill="url(#gLeft)"/>
+      <ellipse cx="1142" cy="240" rx="22" ry="62" fill="#ffffff" opacity="0.55" filter="url(#blur6)"/>
+    </g>
+
+    <!-- 오른쪽 아래: VEREUM -->
+    <g transform="rotate(38 1348 288)">
+      <ellipse cx="1348" cy="288" rx="62" ry="118" fill="url(#gRight)"/>
+      <ellipse cx="1330" cy="236" rx="18" ry="52" fill="#ffffff" opacity="0.32" filter="url(#blur6)"/>
+    </g>
+
+    <!-- 작은 유리 구 -->
+    <circle cx="1496" cy="120" r="34" fill="url(#gSphere)"/>
+    <ellipse cx="1486" cy="106" rx="14" ry="8" fill="#ffffff" opacity="0.8" filter="url(#blur6)"/>
+    <circle cx="1030" cy="352" r="20" fill="url(#gSphere)" opacity="0.9"/>
+    <ellipse cx="1024" cy="345" rx="8" ry="5" fill="#ffffff" opacity="0.8" filter="url(#blur6)"/>
+  </g>
+
+  <!-- 텍스트 -->
   <g font-family="'Pretendard','Toss Product Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
-    <text x="96" y="150" font-size="64" font-weight="800" fill="#191F28" letter-spacing="-2">사용자 문제를 동작하는 서비스까지</text>
-    <text x="96" y="232" font-size="64" font-weight="800" fill="#191F28" letter-spacing="-2"><tspan fill="#3182F6">AI 프로덕트 엔지니어</tspan> 조병호입니다</text>
-    <text x="96" y="294" font-size="26" fill="#6B7684">메이아이 System Engineer 2020.09–2024.03  ·  FLICK  ·  Focus Quest  ·  VEREUM</text>
+    <text x="96" y="104" font-size="22" font-weight="600" fill="#8b95a1">조병호 · HOYA</text>
+    <text x="94" y="188" font-size="60" font-weight="800" fill="#ffffff" letter-spacing="-2">사용자 문제를</text>
+    <text x="94" y="262" font-size="60" font-weight="800" fill="#ffffff" letter-spacing="-2">동작하는 서비스까지</text>
+    <text x="94" y="336" font-size="60" font-weight="800" fill="#4593fc" letter-spacing="-2">AI 프로덕트 엔지니어</text>
+    <text x="96" y="388" font-size="24" fill="#8b95a1">메이아이 System Engineer 2020.09–2024.03</text>
   </g>
 </svg>
