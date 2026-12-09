@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440" role="img" aria-labelledby="t d">
   <title id="t">조병호 | AI 프로덕트 엔지니어</title>
-  <desc id="d">사용자 문제를 동작하는 서비스까지 만드는 AI 프로덕트 엔지니어 조병호입니다. 세 개의 블루 도형은 대표 프로젝트 FLICK, Focus Quest, VEREUM을 뜻합니다.</desc>
+  <desc id="d">사용자 문제를 서비스로 만드는 AI 프로덕트 엔지니어 조병호입니다. 세 개의 블루 도형은 대표 프로젝트 FLICK, Focus Quest, VEREUM을 뜻합니다.</desc>
   <defs>
     <radialGradient id="bgGlow" cx="0.78" cy="0.5" r="0.45">
       <stop offset="0" stop-color="#1d4ed8" stop-opacity="0.38"/>
@@ -80,7 +80,7 @@
   <g font-family="'Pretendard','Toss Product Sans','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
     <text x="96" y="104" font-size="22" font-weight="600" fill="#8b95a1">조병호 · HOYA</text>
     <text x="94" y="188" font-size="60" font-weight="800" fill="#ffffff" letter-spacing="-2">사용자 문제를</text>
-    <text x="94" y="262" font-size="60" font-weight="800" fill="#ffffff" letter-spacing="-2">동작하는 서비스까지</text>
+    <text x="94" y="262" font-size="60" font-weight="800" fill="#ffffff" letter-spacing="-2">서비스로 만드는</text>
     <text x="94" y="336" font-size="60" font-weight="800" fill="#4593fc" letter-spacing="-2">AI 프로덕트 엔지니어</text>
     <text x="96" y="388" font-size="24" fill="#8b95a1">메이아이 System Engineer 2020.09–2024.03</text>
   </g>

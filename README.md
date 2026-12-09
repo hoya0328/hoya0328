@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-hero.svg" width="100%" alt="사용자 문제를 동작하는 서비스까지 만드는 AI 프로덕트 엔지니어 조병호입니다. 메이아이 System Engineer 2020.09–2024.03, FLICK, Focus Quest, VEREUM" />
+  <img src="./assets/profile-hero.svg" width="100%" alt="사용자 문제를 서비스로 만드는 AI 프로덕트 엔지니어 조병호입니다. 메이아이 System Engineer 2020.09–2024.03, FLICK, Focus Quest, VEREUM" />
 </p>
 
 <p align="center">
@@ -17,55 +17,31 @@
 
 ## Selected Projects
 
-### 01. FLICK · 감정에서 시작하는 영화 기록
+<a href="https://github.com/hoya0328/flick"><img src="./assets/card-flick.png" width="100%" alt="FLICK: 감정으로 영화를 찾고 나만의 시선으로 기록하는 영화 저널. 웹 베타 공개" /></a>
 
-<a href="https://github.com/hoya0328/flick">
-  <img src="./assets/flick.png" width="100%" alt="FLICK: 감정으로 발견하고 Light와 Core로 기록하는 영화 저널" />
-</a>
+신한대 디자인학과 학생과 협업해 서비스로 발전시켰고, 해당 학생의 졸업작품 기재에도 함께 도움을 준 앱입니다.
 
-**영화 발견부터 감상 기록, 취향 회고까지 이어지는 영화 저널입니다.** 짧게 남기는 Light와 깊이 정리하는 Core로 기록의 진입 부담을 낮추고, 쌓인 기록을 캘린더와 취향 리포트로 다시 보게 했습니다. 신한대 디자인학과 학생과 협업해 서비스로 발전시켰고, 해당 학생의 졸업작품 기재에도 함께 도움을 준 앱입니다.
+- **한 일:** 기록 모드(Light/Core) 기획, Expo 앱·웹 구현, Supabase 인증·데이터 설계, Gemini 연동
+- **핵심 판단:** AI는 선택해서 쓰는 보조 기능이고 저장은 사용자가 확정합니다. 게스트 세션이 만료돼도 초안을 복사해 새로 시작할 수 있게 했고, 운영 베타에서 저장·복원·종료를 확인했습니다. [검증 기록](https://github.com/hoya0328/flick/blob/main/docs/GUEST_RECOVERY_2026-11-24.md)
+- **남은 일:** 계정 간 접근 경계의 최종 통합 검증, 네이티브 배포
 
-- **담당 범위:** 제품 흐름과 기록 모드 기획, Expo 기반 앱·웹 구현, Supabase 인증·데이터 설계, TMDB·Gemini 연동.
-- **AI 설계:** Gemini는 사용자가 선택해서 쓰는 보조 기능이고, 저장은 사용자가 확정할 때만 일어납니다. 기록은 비공개가 기본입니다.
-- **복구 사례:** 게스트 세션이 만료되면 작성 중이던 초안을 복사하고 새 체험을 시작할 수 있게 바꿨습니다. 운영 베타에서 테스트 게스트 1개로 비공개 Light 기록의 저장, 새로고침 후 복원, 체험 종료를 확인했습니다. [검증 기록](https://github.com/hoya0328/flick/blob/main/docs/GUEST_RECOVERY_2026-11-24.md)
-- **현재 상태:** 반응형 웹 베타 공개. 네이티브 배포와 계정 간 접근 경계의 최종 통합 검증은 아직 남아 있습니다.
+[웹 베타 사용해 보기 →](https://flick-film-journal--beta.expo.app) · [저장소](https://github.com/hoya0328/flick)
 
-`Expo` `React Native` `TypeScript` `Supabase` `Gemini`
+<a href="https://github.com/hoya0328/focus-quest"><img src="./assets/card-focus-quest.png" width="100%" alt="Focus Quest: 중단해도 다시 시작할 수 있는 픽셀 모험 포모도로. 웹·PWA 공개" /></a>
 
-[웹 베타 사용해 보기 →](https://flick-film-journal--beta.expo.app) · [저장소와 설계](https://github.com/hoya0328/flick)
+- **한 일:** 집중·중단·복귀 흐름 기획, React UI와 Phaser 장면 구현, 타이머·저장 상태 설계
+- **핵심 판단:** 타이머를 절대 종료 시각으로 계산하고 화면 연출과 분리해, 새로고침 후에도 남은 시간이 맞게 복구되도록 설계했습니다. 게스트와 계정 기록은 기록별 버전 충돌을 기준으로 병합합니다. [동기화 제작기](https://letshoya.tistory.com/28)
+- **남은 일:** 브라우저별 알림, 실기기 복구 검증
 
-### 02. Focus Quest · 집중을 이어가는 작은 모험
+[서비스 사용해 보기 →](https://focus-quest.hoya0328.workers.dev) · [저장소](https://github.com/hoya0328/focus-quest)
 
-<a href="https://github.com/hoya0328/focus-quest">
-  <img src="./assets/focus-quest.png" width="100%" alt="Focus Quest: 등산·수영·낚시 모험으로 표현하는 집중과 복귀 경험" />
-</a>
+<a href="https://github.com/hoya0328/VEREUM"><img src="./assets/card-vereum.png" width="100%" alt="VEREUM: 하루 한 장, 새로 알게 된 말을 카드로 모으는 학습 앱. 웹 프로토타입" /></a>
 
-**집중 시간의 흐름을 픽셀 모험으로 보여주는 포모도로 서비스입니다.** 등산·수영·낚시 장면과 타이머를 연결하고, 중단한 뒤에는 더 짧은 목표로 돌아올 수 있는 Recovery Quest를 설계했습니다.
+- **한 일:** 제품 기획, 학습·보상 규칙 설계, 모바일 화면 구현, 문항·카드 콘텐츠 구성, 서버와 SQLite 데이터 설계
+- **핵심 판단:** 정답을 맞히기 전에는 카드의 정체와 해설이 서버 응답에 담기지 않고, 하루 보상은 중복 지급되지 않게 처리합니다. 자동 테스트와 보안 스캔으로 확인했습니다.
+- **남은 일:** 실제 휴대폰 확인, 이용자 관찰(학습 효과는 아직 측정하지 않았습니다), 온라인 배포
 
-- **담당 범위:** 집중·중단·복귀 흐름 기획, React UI와 Phaser 장면 구현, 타이머·저장 상태 설계, PWA 구성.
-- **핵심 설계:** 타이머는 절대 종료 시각으로 계산하고 화면 연출과 분리해, 새로고침 후에도 남은 시간이 맞게 복구되도록 설계했습니다. 게스트 저장과 계정 동기화는 기록별 버전 충돌을 기준으로 병합합니다. [동기화 제작기](https://letshoya.tistory.com/28)
-- **현재 상태:** 웹·PWA 공개. 브라우저별 알림과 실기기 복구 검증을 이어가고 있습니다.
-
-`Next.js` `React` `TypeScript` `Phaser` `Supabase` `Cloudflare Workers`
-
-[서비스 사용해 보기 →](https://focus-quest.hoya0328.workers.dev) · [저장소와 설계](https://github.com/hoya0328/focus-quest)
-
-### 03. VEREUM · 하루 한 장으로 말을 모으는 학습 앱
-
-<a href="https://github.com/hoya0328/VEREUM">
-  <img src="./assets/vereum.png" width="100%" alt="VEREUM: 하루 한 장, 새로 알게 된 말을 카드로 모으는 모바일 학습 앱" />
-</a>
-
-**하루에 한 장, 짧은 이야기를 읽고 새로 알게 된 말을 카드로 모으는 모바일 중심 웹 앱입니다.** 오늘의 한 장과 3문제 판, 모음·메모·복습·주간판으로 학습이 이어지게 설계했습니다.
-
-- **담당 범위:** 제품 기획, 학습·보상 규칙 설계, 모바일 화면 설계와 구현, 문항·카드 콘텐츠 구성, 서버와 SQLite 데이터 설계.
-- **핵심 설계:** 정답을 맞히기 전에는 카드의 신원과 해설이 서버 응답에 담기지 않습니다. 사용자 기록은 서버가 소유하고, 하루 문제 배정과 보상은 중복 지급되지 않도록 처리합니다.
-- **검증:** 자동 테스트와 보안 스캔, 모바일 화면 점검을 개발 흐름에 넣었습니다. 실제 사용자 반응과 학습 효과는 아직 측정하지 않았습니다.
-- **현재 상태:** 모바일 우선 웹 프로토타입. 네이티브 앱 빌드와 온라인 배포는 아직 하지 않았습니다. 실제 휴대폰 확인과 이용자 관찰이 남아 있습니다.
-
-`Node.js` `SQLite` `JavaScript`
-
-[저장소와 설계](https://github.com/hoya0328/VEREUM)
+[저장소](https://github.com/hoya0328/VEREUM)
 
 ## Team Projects
 
